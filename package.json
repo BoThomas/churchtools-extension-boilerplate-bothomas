@@ -1,7 +1,7 @@
 {
   "name": "churchtools-extension-boilerplate-bothomas",
   "private": true,
-  "packageManager": "pnpm@10.26.2",
+  "packageManager": "pnpm@10.34.5",
   "scripts": {
     "dev": "turbo dev",
     "build": "turbo build",
@@ -24,7 +24,7 @@
     "prettier": "^3.9.10",
     "turbo": "^2.11.10",
     "typescript": "^6.0.3",
-    "vite": "^8.3.5",
+    "vite": "^8.4.2",
     "vitest": "^4.1.12"
   }
 }

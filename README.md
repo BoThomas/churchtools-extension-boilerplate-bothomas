@@ -16,13 +16,13 @@ If `pnpm` is not installed yet, enable it through Corepack, which ships with rec
 
 ```bash
 corepack enable
-corepack prepare pnpm@10.26.2 --activate
+corepack prepare pnpm@10.34.5 --activate
 ````
 
 If Corepack is unavailable, install the pinned package manager manually:
 
 ```bash
-npm install -g pnpm@10.26.2
+npm install -g pnpm@10.34.5
 ```
 
 ```bash

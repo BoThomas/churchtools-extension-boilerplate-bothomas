@@ -13,6 +13,7 @@ dangerouslyAllowAllBuilds: false
 # https://github.com/advisories/GHSA-3g3m-2fjr-6pw4
 # https://github.com/advisories/GHSA-g3hv-75wg-m249
 overrides:
-  'js-beautify>glob': '^14.0.2'
-  'editorconfig>minimatch': '^11.0.1'
-  'readdir-glob>minimatch': '^11.0.1'
+  'js-beautify>glob': '^14.0.6'
+  'editorconfig>minimatch': '^11.0.8'
+  'readdir-glob>minimatch': '^11.0.8'
+  'semver@7.8.5': '7.8.6'
